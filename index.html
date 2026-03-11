@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html><section class="title">
+<h1>UENO TOURS</h1>
+<p>
+
+人の温もり<br>
+
+アートとグルメ<br>
+
+歴史と文化
+</p>
+</section>
+<section class="tour">
+<div class="tour-card">
+<img src="ame.png">
+<h3>上野観光<h3>
+<p>歴史と文化</p>
+</div>
+<div class="tour-card">
+<img src="kin.png">
+<h3>グルメ</h3>
+<p>人気の飲食店</p>
+</div>
+<div class="tour-card">
+<img src="pannda.png">
+<h3>アート</h3>
+<p>美術館と文化</p>
+</div>
+</section>
+ 
+ 
+<head>
+<meta charset="UTF-8">
+<title>Ueno Tours</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+<h1>UENO</h1>
+<nav>
+<a href="#">Instagram</a>
+<a href="#">X</a>
+<a href="#">Facebook</a>
+</nav>
+</header>
+ 
+<header>
+
+<div class="menu-btn">
+
+☰
+</div>
+<nav class="menu">
+<a href="#">HOME</a>
+<a href="#">TOUR</a>
+<a href="#">ABOUT</a>
+<a href="#">CONTACT</a>
+</nav>
+</header>
+ 
+<section class="hero">
+<img src="sakura.png">
+</section>
+<section class="title">
+    <section class="about">
+<h2>ようこそ、上野へ。</h2>
+<p>
+歴史と文化、アートとグルメが集まる街。<br>
+多くの人が訪れる魅力的なエリアです。
+<p>
+博物館に美術館、それから動物園まで。
+</p>
+</section>
+
+</p>
+</section>
+<footer>
+<p>© UENO TOURS</p>
+<section class="contact">
+<h2>お問い合わせ</h2>
+<form>
+<input type="text" placeholder="お名前">
+<input type="email" placeholder="メールアドレス">
+<textarea placeholder="お問い合わせ内容"></textarea>
+<button>送信</button>
+</form>
+</section>
+</footer>
+ <script>
+
+const btn = document.querySelector(".menu-btn");
+
+const menu = document.querySelector(".menu");
+
+btn.onclick = function(){
+
+if(menu.style.display === "flex"){
+
+menu.style.display = "none";
+
+}else{
+
+menu.style.display = "flex";
+
+}
+
+}
+</script>
+ 
+</body>
+</html>
+ 
